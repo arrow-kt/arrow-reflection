@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 val kotlinVersion = "1.8.255-SNAPSHOT"
 
 plugins {
-  id("org.jetbrains.kotlin.jvm") version "1.8.255-SNAPSHOT"
+  id("org.jetbrains.kotlin.jvm") version "1.9.25"
   id("io.arrow-kt.reflect") version "0.1.0"
   application
 }
